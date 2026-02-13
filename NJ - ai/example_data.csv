@@ -1,0 +1,6 @@
+date_column,numeric_column,categorical_column,text_column
+01/01/2022,10,A,This is some text with stopwords.
+02/01/2022,20,B,Another piece of text for testing.
+03/01/2022,15,A,Here's more text data.
+04/01/2022,25,C,Text data is interesting to analyze.
+05/01/2022,12,B,Make sure to clean the data properly.

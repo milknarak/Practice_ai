@@ -1,0 +1,6 @@
+date_column,numeric_column,categorical_column,text_column
+2022-01-01,10.0,A,text stopwords .
+2022-02-01,15.666666666666666,B,Another piece text testing .
+2022-03-01,15.666666666666666,A,'s text data .
+2022-04-01,25.0,C,nan
+2022-05-01,12.0,B,nan
